@@ -1,0 +1,19 @@
+:root {
+  --color-background: #f6faf5;
+  --color-surface: #ffffff;
+  --color-primary: #28734b;
+  --color-primary-hover: #1d5939;
+  --color-heading: #183d30;
+  --color-text: #4f6659;
+  --color-muted: #64796b;
+  --color-border: #dce8dc;
+  --color-soft: #e7f1e4;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
